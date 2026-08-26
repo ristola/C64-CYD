@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pio run *)",
+      "Bash(ls -la /dev/cu.usbserial* /dev/cu.wchusbserial* /dev/cu.SLAB* 2>&1)",
+      "Read(//dev/**)",
+      "Bash(ls /dev/cu.* 2>&1)"
+    ]
+  }
+}
